@@ -37,27 +37,23 @@ The second part moves to **PyTorch implementations** of classical and modern neu
 ## Table of Contents
 
 * [1. Deep Learning From Scratch](#1-deep-learning-from-scratch)
-
   * [Multilayer Perceptron](#multilayer-perceptron-mlp)
   * [Optimization Algorithms](#optimization-algorithms)
   * [Convolutional Neural Networks](#convolutional-neural-networks-cnns)
   * [Recurrent Neural Networks](#recurrent-neural-networks-rnns)
-* [2. Deep Learning with PyTorch](#2-deep-learning-with-pytorch)
 
+* [2. Deep Learning with PyTorch](#2-deep-learning-with-pytorch)
   * [MLP](#pytorch-mlp)
   * [CNN Architectures](#pytorch-cnns)
   * [RNN, LSTM and GRU](#pytorch-rnn-lstm-and-gru)
+  * [Transformer Architectures](#pytorch-transformers)
+    * [Transformer-Based NLP — Semantic Analysis](#1-transformer-based-nlp--semantic-analysis)
+    * [Vision Transformer (ViT)](#2-vision-transformer-vit)
+
 * [Practical Projects](#practical-projects)
 * [From Mathematical Foundations to Practical Deep Learning](#from-mathematical-foundations-to-practical-deep-learning)
-* [Attention Mechanisms & Transformers — Coming Soon](#attention-mechanisms--transformers--coming-soon)
 * [Full Video Course](#full-video-course)
 * [Contact](#contact)
-
----
-
-# Attention Mechanisms & Transformers — Coming Soon
-
-**Attention mechanisms and Transformer architectures will be added soon**, continuing the same progression from mathematical foundations and manual implementations to practical PyTorch models.
 
 ---
 
@@ -184,6 +180,30 @@ The recurrent-network section covers sequence models for classification, time-se
 * **Bidirectional LSTM**
 
 **[Open PyTorch RNN implementations](https://github.com/Mohammad-Norizadeh-Cherloo/Deep-Learning-From-Scratch/tree/main/Deep%20Learning-PyTorch/3-%20RNNs)**
+
+---
+
+## PyTorch Transformers
+
+This section introduces Transformer-based architectures and their practical applications in natural language processing and computer vision.
+
+The section is continuously evolving. **New implementations, practical projects, and applications across different domains will be added over time.** The two currently available projects cover text and image processing:
+
+### 1. Transformer-Based NLP — Semantic Analysis
+
+Exploring Transformer architectures and their applications in natural language processing and semantic analysis.
+
+**[Open NLP — Semantic Analysis implementations](https://github.com/Mohammad-Norizadeh-Cherloo/Deep-Learning-From-Scratch/tree/main/Deep%20Learning-PyTorch/4-%20Transformers/1-%20NLP-Semantic%20Analysis)**
+
+### 2. Vision Transformer (ViT)
+
+Implementation of Vision Transformer architectures for image processing and computer vision applications.
+
+**[Open Vision Transformer implementations](https://github.com/Mohammad-Norizadeh-Cherloo/Deep-Learning-From-Scratch/tree/main/Deep%20Learning-PyTorch/4-%20Transformers/2-%20VIT-Vision%20Transformer)**
+
+More Transformer implementations and practical projects covering different architectures, tasks, and application domains will be added progressively.
+
+---
 
 ---
 
