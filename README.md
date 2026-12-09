@@ -186,11 +186,11 @@ The recurrent-network section covers sequence models for classification, time-se
 ## PyTorch Transformers
 
 This section introduces Transformer-based architectures and their practical applications in natural language processing and computer vision.
-
+![Attention](images/attention%20is%20all%20you%20need.png)
 The section is continuously evolving. **New implementations, practical projects, and applications across different domains will be added over time.** The two currently available projects cover text and image processing:
 
 ### 1. Transformer-Based NLP — Semantic Analysis
-
+![Transformer](images/transformer-decoder.jpg)
 Exploring Transformer architectures and their applications in natural language processing and semantic analysis.
 
 **[Open NLP — Semantic Analysis implementations](https://github.com/Mohammad-Norizadeh-Cherloo/Deep-Learning-From-Scratch/tree/main/Deep%20Learning-PyTorch/4-%20Transformers/1-%20NLP-Semantic%20Analysis)**
@@ -198,7 +198,7 @@ Exploring Transformer architectures and their applications in natural language p
 ### 2. Vision Transformer (ViT)
 
 Implementation of Vision Transformer architectures for image processing and computer vision applications.
-
+![ViT](images/Vision%20Transformer%20(ViT).png)
 **[Open Vision Transformer implementations](https://github.com/Mohammad-Norizadeh-Cherloo/Deep-Learning-From-Scratch/tree/main/Deep%20Learning-PyTorch/4-%20Transformers/2-%20VIT-Vision%20Transformer)**
 
 More Transformer implementations and practical projects covering different architectures, tasks, and application domains will be added progressively.
